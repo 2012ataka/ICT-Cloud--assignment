@@ -1,0 +1,9 @@
+# terraform.tfvars.example
+# 変数を外部から上書きする場合のサンプルファイルです。
+# 実際にはこのファイルをコピーし、「terraform.tfvars」にリネームして使用します。
+
+# 公開ポート番号の変更例
+nginx_port = 8080
+
+# コンテナ名の変更例
+container_name = "sauna-project-web"

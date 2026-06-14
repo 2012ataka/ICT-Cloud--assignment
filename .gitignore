@@ -1,0 +1,16 @@
+# .gitignore
+# Terraformのシステムファイルやダウンロードしたプラグインを除外
+**/.terraform/*
+.terraform.lock.hcl
+
+# 状態管理ファイル（インフラの現在の状態が記録されるため公開NG）
+*.tfstate
+*.tfstate.*
+
+# 変数ファイル（認証情報が入る可能性があるため除外対象にする）
+*.tfvars
+*.tfvars.json
+
+# OSの一時ファイル
+.DS_Store
+Thumbs.db
